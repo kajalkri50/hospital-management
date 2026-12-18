@@ -1,3 +1,9 @@
+## 🌐 Live Demo
+
+**Live Project:** [Hospital Management System](https://the-html.onrender.com)
+
+
+
 # Smart Hospital Finder & Emergency Healthcare Platform
 
 Modular Django + Tailwind stack for **GPS hospital discovery**, **bed polling**, **appointments with Stripe**, **emergency nearest-ER flow**, **hospital admin dashboards**, **rule-based chatbot**, and **email notifications**.
